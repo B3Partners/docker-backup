@@ -1,7 +1,7 @@
 FROM debian:trixie-slim
 
-ARG DOCKERIZE_VERSION=0.12.0
-ARG OFELIA_VERSION=0.3.22
+ARG DOCKERIZE_VERSION=0.16.0
+ARG OFELIA_VERSION=0.3.23
 ARG POSTGRES_CLIENT_VERSION=18
 
 LABEL org.opencontainers.image.authors="support@b3partners.nl" \
